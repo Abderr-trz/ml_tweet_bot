@@ -1,4 +1,11 @@
+# Ignore Python bytecode and logs
 logs/
 *.log
 __pycache__/
 *.pyc
+# Exclude virtual environments
+env/
+venv/
+.venv/
+# Exclude Python site-packages
+Lib/site-packages/
