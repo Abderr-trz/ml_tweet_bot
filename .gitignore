@@ -1,11 +1,19 @@
-# Ignore Python bytecode and logs
-logs/
-*.log
-__pycache__/
-*.pyc
-# Exclude virtual environments
-env/
+# Virtual environments
+XAutomation/
 venv/
+env/
 .venv/
-# Exclude Python site-packages
-Lib/site-packages/
+
+# Large binary files
+*.lib
+*.dll
+*.so
+site-packages/
+
+# Other common exclusions
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.DS_Store
+*.csv  # Optional: exclude large data files
