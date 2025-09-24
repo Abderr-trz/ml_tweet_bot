@@ -4,16 +4,23 @@ venv/
 env/
 .venv/
 
-# Large binary files
+# Large binaries
 *.lib
 *.dll
 *.so
 site-packages/
 
-# Other common exclusions
+# Python cache
 *.pyc
 __pycache__/
 *.pyo
 *.pyd
-.DS_Store
-*.csv  # Optional: exclude large data files
+
+# Logs and temporary files
+logs/
+*.log
+
+# Large datasets (optional)
+*.csv
+*.pkl
+*.h5
